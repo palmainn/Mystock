@@ -3,4 +3,9 @@
 
 [functions]
   directory = "netlify/functions"
-  node_bundler = "esbuild"
+
+[[redirects]]
+  from = "/api"
+  to = "/.netlify/functions/mystock"
+  status = 200
+  force = true
